@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi 👋 I'm Vy!
 
-<!--
-**vyvu73/vyvu73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineer based in Sacramento, CA, working with JavaScript/TypeScript and Python-based tech stacks.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚡ Evalve
+
+I co-created **Evalve**, an open-source tool that helps teams evaluate AI agents and find out which changes actually improve them. It tests one change at a time across real sessions and confirms a winner before it ships.
+
+🔗 [Read the case study](link)
+
+---
+
+### 🛠️ Tools I use
+
+[![My Skills](https://skillicons.dev/icons?i=js,ts,docker,aws,react)](https://skillicons.dev)
+
+---
+
+### 📫 How to reach me
+
+- **Email:** vy.vu1@outlook.com
+- **LinkedIn:** [linkedin.com/in/your-name](https://www.linkedin.com/in/vy-vu-6689633ba/)](link)
