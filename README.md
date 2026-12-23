@@ -8,7 +8,7 @@ I'm a Software Engineer based in Sacramento, CA, working with JavaScript/TypeScr
 
 I co-created **Evalve**, an open-source tool that helps teams evaluate AI agents and find out which changes actually improve them. It tests one change at a time across real sessions and confirms a winner before it ships.
 
-🔗 [Read the case study](link)
+🔗 [Read the case study](https://evalve.app/)
 
 ---
 
@@ -21,4 +21,5 @@ I co-created **Evalve**, an open-source tool that helps teams evaluate AI agents
 ### 📫 How to reach me
 
 - **Email:** vy.vu1@outlook.com
-- **LinkedIn:** [linkedin.com/in/your-name](https://www.linkedin.com/in/vy-vu-6689633ba/)](link)
+- **LinkedIn:** [linkedin.com/in/your-name](https://www.linkedin.com/in/vy-vu-6689633ba/)]
+- 
