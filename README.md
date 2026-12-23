@@ -21,5 +21,5 @@ I co-created **Evalve**, an open-source tool that helps teams evaluate AI agents
 ### 📫 How to reach me
 
 - **Email:** vy.vu1@outlook.com
-- **LinkedIn:** [linkedin.com/in/your-name](https://www.linkedin.com/in/vy-vu-6689633ba/)]
+- **LinkedIn:** [linkedin.com/in/vyvu73](https://www.linkedin.com/in/vy-vu-6689633ba/)
 - 
