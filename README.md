@@ -14,7 +14,7 @@ I co-created **Evalve**, an open-source tool that helps teams evaluate AI agents
 
 ### 🛠️ Tools I use
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,docker,aws,react,terraform)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,ts,docker,aws,react,terraform,python)](https://skillicons.dev)
 
 ---
 
